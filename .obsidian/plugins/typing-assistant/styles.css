@@ -1,0 +1,734 @@
+:root {
+    --show-empty-prompt: none;
+}
+
+:root, .theme-light, .theme-dark {
+    --ta-surface: var(--background-primary);
+    --ta-inset: var(--background-secondary);
+    --ta-line: var(--background-modifier-border);
+    --ta-radius: 11px;
+    --ta-control-radius: 7px;
+    --ta-shadow: 0 2px 5px rgb(35 29 22 / 7%), 0 12px 32px rgb(35 29 22 / 14%);
+}
+
+.theme-dark {
+    --ta-shadow: 0 2px 6px rgb(0 0 0 / 26%), 0 12px 32px rgb(0 0 0 / 38%);
+}
+
+.ta-bookmark {
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    overflow: hidden;
+    color: var(--text-normal);
+    background: var(--ta-surface);
+    border: 1px solid var(--ta-line);
+    border-radius: var(--ta-radius);
+}
+
+.ta-bookmark.is-clickable {
+    cursor: pointer;
+}
+
+.ta-bookmark.is-clickable:hover {
+    background: var(--ta-inset);
+    border-color: var(--background-modifier-border-hover, var(--ta-line));
+}
+
+.ta-bookmark-content {
+    flex: 2;
+    min-width: 0;
+    padding: 14px 16px;
+}
+
+.ta-bookmark-title {
+    overflow: hidden;
+    margin-bottom: 3px;
+    line-height: 1.4;
+    font-weight: 600;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.ta-bookmark-description {
+    display: -webkit-box;
+    overflow: hidden;
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+    line-height: 1.45;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.ta-bookmark-url {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    color: var(--text-muted);
+    font-size: var(--font-ui-smaller);
+}
+
+.ta-bookmark-url-logo {
+    width: 14px;
+    height: 14px;
+    flex: 0 0 14px;
+    object-fit: contain;
+}
+
+.ta-bookmark-url-text {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.ta-bookmark-cover {
+    flex: 1;
+    position: relative;
+    min-width: 0;
+}
+
+.ta-bookmark-cover img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 400px) {
+    .ta-bookmark-cover { display: none; }
+}
+
+.cm-active:has(br):not(.HyperMD-codeblock)::before {
+    display: var(--show-empty-prompt);
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 3px;
+    color: var(--text-faint);
+    content: var(--ta-empty-line-hint, "");
+}
+
+.table-editor .cm-active:has(br)::before {
+    display: none;
+}
+
+.link-input input {
+    width: 100%;
+}
+
+.display-none {
+    display: none;
+}
+
+.modal:has(.ta-link-content) {
+    width: min(408px, calc(100vw - 32px));
+    border-color: var(--ta-line);
+    border-radius: var(--ta-radius);
+    box-shadow: var(--ta-shadow);
+}
+
+.ta-link-content h2 {
+    margin: 0 28px 16px 0;
+    color: var(--text-normal);
+    font-size: var(--font-ui-large);
+    font-weight: 600;
+}
+
+.ta-link-content .setting-item {
+    gap: 8px;
+    padding: 0;
+    border: 0;
+}
+
+.ta-link-content .setting-item:first-of-type {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.ta-link-content .setting-item-name {
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+    font-weight: 500;
+}
+
+.ta-link-content input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+}
+
+.ta-link-content input:focus {
+    outline: 2px solid var(--interactive-accent);
+    outline-offset: 0;
+    box-shadow: none;
+}
+
+.ta-link-content .setting-item + .setting-item {
+    margin-top: 16px;
+}
+
+.ta-link-content input,
+.ta-link-content button {
+    min-height: 34px;
+    border-radius: var(--ta-control-radius);
+}
+
+.ta-link-content button { cursor: pointer; }
+
+.ta-settings {
+    display: grid;
+    gap: 12px;
+    align-content: start;
+    color: var(--text-normal);
+}
+.ta-settings [hidden] { display: none !important; }
+
+.ta-settings-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+}
+
+.ta-settings .ta-settings-header h2 { padding: 0; margin: 0; }
+.ta-settings .ta-settings-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+}
+.ta-settings-back span { display: inline-flex; }
+
+.ta-settings h3 {
+    margin: 12px 0 -6px;
+    padding: 0;
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+    font-weight: 600;
+}
+
+.ta-settings .ta-settings-basic > .setting-item {
+    padding: 12px 0;
+    margin: 0;
+    background: transparent;
+    border: 0;
+    border-block-end: 1px solid var(--ta-line);
+    border-radius: 0;
+    box-shadow: none;
+}
+.ta-settings-basic .setting-item-info { min-width: 0; }
+.ta-settings-basic .setting-item-control { flex-shrink: 0; }
+.ta-settings .checkbox-container:not([aria-disabled="true"]) { cursor: pointer; }
+
+.ta-settings button:not(:disabled) { cursor: pointer; }
+.ta-settings .ta-settings-manage {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    height: auto;
+    padding: 14px;
+    margin: 4px 0 0;
+    color: var(--text-normal);
+    background: var(--ta-inset);
+    border: 1px solid var(--ta-line);
+    border-radius: var(--ta-radius);
+    box-shadow: none;
+    text-align: start;
+    white-space: normal;
+}
+.ta-settings-manage strong { display: block; font-weight: 600; }
+.ta-settings .ta-settings-manage:hover { background: var(--background-modifier-hover); }
+.ta-settings-support {
+    display: grid;
+    gap: 6px;
+    margin-block-start: 6px;
+    padding-block-start: 12px;
+    border-block-start: 1px solid var(--ta-line);
+}
+.ta-settings .ta-settings-support h3 { margin: 0; }
+.ta-settings-support-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 16px;
+}
+.ta-settings-support-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 30px;
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+    text-decoration: none;
+    cursor: pointer;
+}
+.ta-settings-support-links a:hover { color: var(--text-accent); text-decoration: underline; }
+.ta-settings-support-links a span { display: inline-flex; }
+.ta-settings-support-links a svg { width: 13px; height: 13px; }
+.ta-settings-chevron { margin-inline-start: auto; }
+.ta-settings-menu-icon, .ta-settings-chevron, .ta-command-setting-icon, .ta-command-setting-grip {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: var(--text-muted);
+}
+.ta-settings-menu-icon {
+    width: 32px;
+    height: 32px;
+    background: var(--ta-surface);
+    border: 1px solid var(--ta-line);
+    border-radius: var(--ta-control-radius);
+}
+.ta-settings-count, .ta-settings .ta-settings-hint, .ta-settings-empty {
+    color: var(--text-muted);
+    font-size: var(--font-ui-small);
+    font-weight: normal;
+}
+.ta-settings-manage .ta-settings-count { display: block; margin-top: 3px; }
+.ta-settings .ta-settings-hint, .ta-settings .ta-settings-empty { padding: 0; margin: 0; }
+.ta-settings .ta-settings-empty { padding-block: 24px; text-align: center; }
+.ta-settings .ta-settings-back, .ta-command-moves button, .ta-custom-command-row-actions button {
+    width: fit-content;
+    height: auto;
+    padding: 4px;
+    background: transparent;
+    border: 0;
+    border-radius: var(--ta-control-radius);
+    box-shadow: none;
+}
+.ta-settings .ta-settings-back { margin-inline-start: -4px; }
+.ta-settings .ta-settings-back:hover,
+.ta-command-moves button:not(:disabled):hover,
+.ta-custom-command-row-actions button:hover { color: var(--text-normal); background: var(--background-modifier-hover); }
+.ta-custom-command-row-actions .ta-delete-custom-command:hover { color: var(--text-error); }
+.ta-command-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+.ta-command-controls .ta-settings-search { flex: 1 1 12rem; }
+.ta-add-custom-command { cursor: pointer; max-width: 100%; white-space: normal; height: auto; }
+.ta-settings .ta-settings-search { width: 100%; min-width: 0; }
+.ta-command-settings-list {
+    max-height: min(52vh, 27rem);
+    overflow-y: auto;
+    border-block: 1px solid var(--ta-line);
+}
+.ta-command-setting {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 39px;
+    padding-inline: 4px 12px;
+}
+@media (pointer: fine) {
+    .ta-command-setting > .checkbox-container {
+        --toggle-width: var(--toggle-s-width, 34px);
+        --toggle-border-width: var(--toggle-s-border-width, 2px);
+        --toggle-thumb-width: var(--toggle-s-thumb-width, 15px);
+        --toggle-thumb-height: var(--toggle-s-thumb-height, 15px);
+    }
+}
+.ta-command-setting:hover, .ta-command-setting:focus-within { background: var(--background-modifier-hover); }
+.ta-command-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.ta-command-setting.is-hidden-command .ta-command-name { color: var(--text-muted); }
+.ta-command-setting-grip { align-self: stretch; width: 22px; cursor: grab; touch-action: none; }
+.ta-command-setting-grip:active { cursor: grabbing; }
+.ta-settings .is-filtered .ta-command-setting-grip { visibility: hidden; }
+.ta-settings .is-filtered .ta-command-moves { display: none; }
+.ta-settings svg { width: 16px; height: 16px; }
+.ta-command-moves, .ta-custom-command-row-actions { display: flex; gap: 2px; }
+.ta-custom-command-row-actions { flex: none; }
+.ta-command-moves button, .ta-custom-command-row-actions button {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    color: var(--text-muted);
+}
+.ta-command-moves span, .ta-custom-command-row-actions span { display: flex; }
+.ta-command-moves button:disabled { opacity: .3; }
+.ta-settings :is(button, a, input):focus-visible {
+    outline: 2px solid var(--interactive-accent);
+    outline-offset: -2px;
+}
+@media (pointer: coarse) {
+    .ta-command-setting { min-height: 46px; gap: 4px; }
+    .ta-command-moves button, .ta-settings .ta-settings-back, .ta-custom-command-row-actions button { min-height: 44px; }
+    .ta-command-moves button { width: 40px; }
+    .ta-command-setting-grip { width: 32px; }
+    .ta-settings-support-links a { min-height: 44px; }
+}
+
+.ta-custom-command-form {
+    display: grid;
+    gap: 12px;
+}
+.ta-custom-command-form h2, .ta-custom-command-form p { margin: 0; }
+.ta-custom-command-form label, .ta-custom-command-text-field {
+    display: grid;
+    gap: 6px;
+}
+.ta-custom-command-form :is(input, textarea) { width: 100%; }
+.ta-custom-command-form textarea { resize: vertical; }
+.ta-custom-command-form p { color: var(--text-muted); }
+.ta-custom-command-intro { font-size: var(--font-ui-small); line-height: 1.5; }
+.ta-custom-command-delete-prompt { overflow-wrap: anywhere; }
+.ta-custom-command-text-field, .ta-custom-command-text-tools { min-inline-size: 0; }
+.ta-custom-command-text-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+}
+.ta-custom-command-text-tools > label,
+.ta-custom-command-character-shortcuts { flex: none; }
+.ta-custom-command-character-shortcuts {
+    display: flex;
+    gap: 4px;
+}
+.ta-custom-command-text-tools button { height: auto; white-space: normal; cursor: pointer; }
+.ta-custom-command-character-shortcuts button { white-space: nowrap; }
+.ta-custom-command-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+
+.modal.ta-custom-command-dialog {
+    --ta-custom-command-dialog-padding: clamp(16px, 4vw, 22px);
+    --dialog-width: max(464px, calc(var(--ta-custom-command-toolbar-width, 0px) + 2 * var(--ta-custom-command-dialog-padding) + 2 * var(--modal-border-width, 1px)));
+    --dialog-max-width: calc(100vw - 24px);
+    padding: var(--ta-custom-command-dialog-padding);
+    color: var(--text-normal);
+}
+.ta-custom-command-dialog .ta-custom-command-form { gap: 15px; }
+.ta-custom-command-header {
+    display: grid;
+    gap: 5px;
+    padding-inline-end: 24px;
+}
+.ta-custom-command-header h2 {
+    font-size: var(--font-ui-large, 20px);
+    font-weight: 650;
+    line-height: 1.3;
+}
+.ta-custom-command-dialog label {
+    font-size: var(--font-ui-small, 13px);
+    font-weight: 600;
+}
+.ta-custom-command-dialog :is(input[type="text"], textarea) {
+    box-sizing: border-box;
+    min-height: 34px;
+    padding: 7px 9px;
+    background: var(--ta-surface);
+    border: 1px solid var(--ta-line);
+    border-radius: var(--ta-control-radius);
+    box-shadow: none;
+    font-size: var(--font-ui-medium, 14px);
+    font-weight: 400;
+    line-height: 1.45;
+}
+.ta-custom-command-dialog textarea { min-height: 104px; }
+.ta-custom-command-dialog :is(input[type="text"], textarea):focus {
+    border-color: var(--interactive-accent);
+    outline: 1px solid var(--interactive-accent);
+    outline-offset: 0;
+    box-shadow: none;
+}
+.ta-custom-command-dialog .ta-custom-command-text-tools button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 25px;
+    padding: 2px 8px;
+    color: var(--text-muted);
+    background: transparent;
+    border: 1px solid var(--ta-line);
+    border-radius: var(--ta-control-radius);
+    box-shadow: none;
+    font-size: var(--font-ui-smaller, 12px);
+    line-height: 1.35;
+}
+.ta-custom-command-dialog .ta-custom-command-text-tools > [hidden] { display: none; }
+.ta-custom-command-dialog .ta-custom-command-text-tools button > span {
+    display: inline-flex;
+    flex: none;
+    --icon-size: 12px;
+}
+.ta-custom-command-dialog .ta-custom-command-text-tools button:is(:not(:disabled):hover, [aria-expanded="true"]) {
+    color: var(--text-normal);
+    background: var(--ta-inset);
+}
+.ta-custom-command-character-status {
+    color: var(--text-muted);
+    font-size: var(--font-ui-smaller, 12px);
+    line-height: 1.4;
+}
+.ta-custom-command-dialog .ta-custom-command-actions {
+    padding-block-start: 12px;
+}
+.ta-custom-command-dialog .ta-custom-command-actions button {
+    min-height: 32px;
+    padding-inline: 12px;
+    border-radius: var(--ta-control-radius);
+}
+.ta-custom-command-dialog .ta-custom-command-actions button:not(.mod-cta) {
+    background: transparent;
+    box-shadow: none;
+}
+.ta-custom-command-dialog .ta-custom-command-actions button:not(.mod-cta):not(:disabled):hover {
+    background: var(--ta-inset);
+}
+@media (pointer: coarse) {
+    .ta-custom-command-dialog .ta-custom-command-text-tools button,
+    .ta-custom-command-dialog .ta-custom-command-actions button { min-height: 44px; }
+}
+
+/* All editor popovers share the same surface and control states. */
+.ta-panel {
+    position: fixed;
+    z-index: var(--layer-popover, 100);
+    box-sizing: border-box;
+    padding: 5px;
+    overflow: auto;
+    color: var(--text-normal);
+    background: var(--ta-surface);
+    border: 1px solid var(--ta-line);
+    border-radius: var(--ta-radius);
+    box-shadow: var(--ta-shadow);
+    font-family: var(--font-interface, system-ui, sans-serif);
+    font-size: var(--font-ui-small, 13px);
+    line-height: 1.35;
+}
+
+.ta-panel[hidden], .ta-panel [hidden] { display: none !important; }
+
+.ta-panel button {
+    box-sizing: border-box;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    border-radius: var(--ta-control-radius);
+    box-shadow: none;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+
+.ta-panel button:focus-visible {
+    outline: 2px solid var(--interactive-accent);
+    outline-offset: -2px;
+}
+
+.ta-panel button:is(:disabled, [aria-disabled="true"]) {
+    color: var(--text-muted);
+    opacity: 1;
+    cursor: default;
+}
+
+.ta-panel button:is(:disabled, [aria-disabled="true"]) > .ta-icon { opacity: 0.6; }
+
+.ta-command {
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    overflow: hidden;
+}
+
+.ta-command-hint {
+    flex-shrink: 0;
+    padding: 4px 8px 5px;
+    color: var(--text-muted);
+    font-size: var(--font-ui-smaller, 11px);
+    overflow-wrap: anywhere;
+}
+
+.ta-command-results {
+    position: relative;
+    min-height: 0;
+    overflow: auto;
+}
+
+.ta-command-row {
+    display: grid;
+    grid-template-columns: 18px minmax(0, 1fr);
+    align-items: center;
+    gap: 2px 9px;
+    width: 100%;
+    min-height: 32px;
+    padding: 4px 8px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Pointer movement selects a slash result. The selected row draws the only highlight. */
+.ta-command-row[aria-selected="true"],
+.ta-selection button:not(:disabled):hover,
+.ta-block-options button:not(:disabled):hover {
+    background: var(--background-modifier-hover);
+}
+
+.ta-panel .ta-command-row[aria-selected="true"][aria-disabled="true"] { background: var(--ta-inset); }
+
+.ta-command-text {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 8px;
+    min-width: 0;
+}
+
+.ta-command-action {
+    color: var(--text-muted);
+    font-size: var(--font-ui-smaller, 11px);
+}
+
+.ta-command-row[data-action="convert"] .ta-command-action {
+    padding-inline: 5px;
+    border: 1px solid var(--ta-line);
+    border-radius: 4px;
+}
+
+.ta-command-row[data-action="convert"][aria-disabled="false"] .ta-command-action {
+    color: var(--text-accent);
+}
+
+.ta-command-reason {
+    grid-column: 2;
+    padding-bottom: 2px;
+    color: var(--text-muted);
+    font-size: var(--font-ui-smaller, 11px);
+}
+
+.ta-empty, .ta-selection-hint {
+    padding: 8px;
+    color: var(--text-muted);
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.ta-empty { padding: 12px 9px; }
+
+.ta-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+}
+
+.ta-icon svg {
+    width: 17px;
+    height: 17px;
+    stroke: currentColor;
+    stroke-width: 1.75px;
+}
+
+.ta-selection { width: 188px; }
+.ta-block-options { width: 216px; overscroll-behavior: contain; }
+
+.ta-panel .ta-block-button, .ta-panel .ta-block-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 34px;
+    padding: 6px 8px;
+}
+
+.ta-block-label {
+    flex: 1;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.ta-block-button .ta-block-label { font-weight: 500; }
+
+.ta-chevron, .ta-block-check { color: var(--text-muted); }
+.ta-chevron svg, .ta-block-check svg { width: 15px; height: 15px; }
+.ta-selection:has(+ .ta-block-options[data-side="left"]:not([hidden])) .ta-chevron { transform: rotate(180deg); }
+
+.ta-block-button[aria-expanded="true"], .ta-block-option[aria-checked="true"] {
+    background: var(--ta-inset);
+}
+
+.ta-block-option[aria-checked="true"]:not(:disabled) .ta-block-check { color: var(--text-accent); }
+
+.ta-selection-hint {
+    margin-top: 2px;
+    padding: 6px 8px 4px;
+    font-size: var(--font-ui-smaller, 11px);
+}
+
+.ta-formats {
+    margin-top: 4px;
+    padding-top: 4px;
+    border-top: 1px solid var(--ta-line);
+}
+
+.ta-format-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 3px;
+}
+
+.ta-format-row + .ta-format-row { margin-top: 2px; }
+
+.ta-panel .ta-format-button {
+    display: grid;
+    place-items: center;
+    min-height: 32px;
+    padding: 5px;
+}
+
+.ta-format-button[aria-pressed="true"]:not(:disabled) {
+    color: var(--text-accent);
+    background: var(--background-modifier-active-hover);
+    background: color-mix(in srgb, var(--interactive-accent) 15%, var(--ta-surface));
+}
+
+.ta-format-button[aria-pressed="mixed"]:not(:disabled) {
+    position: relative;
+    color: var(--text-accent);
+}
+
+.ta-format-button[aria-pressed="mixed"]:not(:disabled)::after {
+    position: absolute;
+    inset-block-end: 3px;
+    width: 10px;
+    border-top: 1px dashed currentColor;
+    content: "";
+}
+
+@media (pointer: coarse) {
+    .ta-selection { width: 206px; }
+    .ta-command { width: 304px; }
+    .ta-command-row,
+    .ta-panel .ta-block-button,
+    .ta-panel .ta-block-option,
+    .ta-panel .ta-format-button,
+    .ta-link-content input,
+    .ta-link-content button {
+        min-height: 44px;
+    }
+}
+
+@media (forced-colors: active) {
+    .ta-command-row[aria-selected="true"],
+    .ta-block-button[aria-expanded="true"],
+    .ta-block-option[aria-checked="true"],
+    .ta-format-button[aria-pressed="true"] {
+        outline: 1px solid Highlight;
+        outline-offset: -1px;
+    }
+}

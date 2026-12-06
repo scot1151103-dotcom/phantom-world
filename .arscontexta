@@ -1,0 +1,5 @@
+# Ars Contexta vault marker + config
+# このファイルがあるとプラグインのフックが動く。削除しないこと。
+
+git: true
+session_capture: true

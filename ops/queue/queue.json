@@ -1,0 +1,235 @@
+{
+  "schema_version": 3,
+  "phase_order": {
+    "claim": ["create", "reflect", "reweave", "verify"],
+    "enrichment": ["enrich", "reflect", "reweave", "verify"]
+  },
+  "tasks": [
+    {
+      "id": "claim-001",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md は1ファイル200行未満に抑えると指示が守られやすい",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md は1ファイル200行未満に抑えると指示が守られやすい.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-002",
+      "type": "claim",
+      "status": "pending",
+      "target": "指示が合計150〜200項目を超えると守られにくくなるという説は第三者の主張で未確認",
+      "classification": "open",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/指示が合計150〜200項目を超えると守られにくくなるという説は第三者の主張で未確認.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-003",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md には毎セッション必要な事実だけを書き、コードから読み取れることは書かない",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md には毎セッション必要な事実だけを書き、コードから読み取れることは書かない.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-004",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md は init の下書きから始め、実際に困ったときだけ指示を足して育てる",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md は init の下書きから始め、実際に困ったときだけ指示を足して育てる.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-005",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md の指示は「2スペースでインデント」のように検証できる形で書く",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md の指示は「2スペースでインデント」のように検証できる形で書く.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-006",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md に矛盾する指示があると Claude はどちらかを任意に選んでしまう",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md に矛盾する指示があると Claude はどちらかを任意に選んでしまう.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-007",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md のブロック単位の HTML コメントは読み込み前に除去されコンテキストを消費しない",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md のブロック単位の HTML コメントは読み込み前に除去されコンテキストを消費しない.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-008",
+      "type": "claim",
+      "status": "pending",
+      "target": "IMPORTANT や YOU MUST などの強調表現はもう不要という説は公式の裏付けがない",
+      "classification": "open",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/IMPORTANT や YOU MUST などの強調表現はもう不要という説は公式の裏付けがない.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-009",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md は組織・ユーザー・プロジェクト・ローカルの順に連結され、サブフォルダの分はそこを扱ったときに読み込まれる",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md は組織・ユーザー・プロジェクト・ローカルの順に連結され、サブフォルダの分はそこを扱ったときに読み込まれる.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-010",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md の内容はシステムプロンプトではなくユーザーメッセージとして渡されると公式ドキュメントにある",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md の内容はシステムプロンプトではなくユーザーメッセージとして渡されると公式ドキュメントにある.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-011",
+      "type": "claim",
+      "status": "pending",
+      "target": "@import で CLAUDE.md を分割してもコンテキストの消費量は減らない",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/@import で CLAUDE.md を分割してもコンテキストの消費量は減らない.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-012",
+      "type": "claim",
+      "status": "pending",
+      "target": "rules フォルダのルールに paths を書くと該当ファイルを扱うときだけ読み込まれる",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/rules フォルダのルールに paths を書くと該当ファイルを扱うときだけ読み込まれる.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-013",
+      "type": "claim",
+      "status": "pending",
+      "target": "複数手順の作業や一部フォルダ専用の指示は CLAUDE.md よりスキルやパス指定ルールに置く",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/複数手順の作業や一部フォルダ専用の指示は CLAUDE.md よりスキルやパス指定ルールに置く.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-014",
+      "type": "claim",
+      "status": "pending",
+      "target": "必ず守らせたいことは CLAUDE.md ではなく hooks や permissions.deny で強制する",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/必ず守らせたいことは CLAUDE.md ではなく hooks や permissions.deny で強制する.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-015",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md の指示が守られないときは読み込み・曖昧さ・矛盾の順に切り分ける",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md の指示が守られないときは読み込み・曖昧さ・矛盾の順に切り分ける.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-016",
+      "type": "claim",
+      "status": "pending",
+      "target": "compact の後は CLAUDE.md がディスクから読み直されるので残したい指示はファイルに書く",
+      "classification": "closed",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/compact の後は CLAUDE.md がディスクから読み直されるので残したい指示はファイルに書く.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-017",
+      "type": "claim",
+      "status": "pending",
+      "target": "CLAUDE.md を変更するとプロンプトキャッシュが無効になり次のリクエストが割高になるという指摘がある",
+      "classification": "open",
+      "batch": "2026-12-05-claude-md-効果的な書き方",
+      "file": "メモ/CLAUDE.md を変更するとプロンプトキャッシュが無効になり次のリクエストが割高になるという指摘がある.md",
+      "created": "2026-12-05T12:01:30Z",
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
+    }
+  ],
+  "maintenance_conditions": {
+    "inbox_pressure": {
+      "threshold": 5,
+      "description": "00_受信箱 に未処理の資料が5件以上"
+    },
+    "orphan_memos": {
+      "threshold": 3,
+      "description": "どの地図にも属さないメモが3件以上"
+    },
+    "pending_observations": {
+      "threshold": 10,
+      "description": "未処理の観察が10件以上（/rethink を提案）"
+    },
+    "pending_tensions": {
+      "threshold": 5,
+      "description": "未処理の矛盾が5件以上（/rethink を提案）"
+    },
+    "stale_memos": {
+      "threshold_days": 30,
+      "description": "30日以上更新がなく関連が少ないメモ"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# --- 個人情報（日記・就職関連）は記録しない ---
+/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md
+/就職活動.md
+/履歴書.md
+/職務経歴書.md
+/*.pdf
+
+# --- 秘密情報 ---
+# Local REST API の設定（APIキー・証明書入り）
+.obsidian/plugins/obsidian-local-rest-api/data.json
+# Claudian の会話履歴と設定（会話に個人情報が含まれうる）
+.claudian/
+
+# --- 開くたびに変わるファイル ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/

@@ -1,0 +1,60 @@
+# ops/config.yaml -- ここを編集して設定を調整する
+# 各選択の理由は ops/derivation.md を参照
+
+dimensions:
+  granularity: atomic
+  organization: flat
+  linking: explicit+implicit
+  processing: moderate
+  navigation: 3-tier
+  maintenance: condition-based
+  schema: moderate
+  automation: full
+
+features:
+  semantic-search: false      # qmd 未導入。入れる場合は true にして .mcp.json を用意
+  processing-pipeline: true
+  sleep-processing: false
+  voice-capture: false
+
+processing_tier: auto
+
+processing:
+  depth: standard
+  chaining: suggested
+  extraction:
+    selectivity: moderate
+    categories: auto
+  verification:
+    description_test: true
+    schema_check: true
+    link_check: true
+  reweave:
+    scope: related
+    frequency: after_create
+
+provenance: minimal
+
+# git 自動保存はオン（書き込みのたびに自動でコミット。push はユーザーの依頼時のみ。2026-12-06 変更）
+git:
+  enabled: true
+  auto_commit: true
+
+# 自動処理の対象外（既存ノート）。スキルはここに載ったものを読み書きしない。
+protected_paths:
+  - obsidian/
+  - "*.pdf"
+  - "*.webp"
+  - 2026-*.md
+  - 就職活動.md
+  - 履歴書.md
+  - 職務経歴書.md
+
+personality:
+  enabled: false
+
+research:
+  primary: web-search
+  fallback: web-search
+  last_resort: web-search
+  default_depth: moderate

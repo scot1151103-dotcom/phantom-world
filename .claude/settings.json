@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": ["Edit(/*.md)", "Edit(/*.pdf)", "Edit(/*.webp)", "Edit(/*.png)", "Edit(/*.jpg)", "Edit(/*.jpeg)", "Edit(/*.txt)", "Edit(/*.docx)", "Edit(/*.xlsx)", "Edit(/*.canvas)", "Edit(/*.base)", "Edit(/obsidian/**)"]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash .claude/hooks/session-orient.sh", "timeout": 10 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "bash .claude/hooks/validate-note.sh", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}
