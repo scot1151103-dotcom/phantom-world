@@ -16,7 +16,7 @@ engine_version: "1.0.0"
 | ナビゲーション | 3-tier（ハブ → 地図 → メモ） | 既定 | Inferred |
 | 保守 (Maintenance) | condition-based | 既定 | Inferred |
 | スキーマ (Schema) | moderate（description, テーマ, 試した日, 結果, 関連メモ, tags） | 指定された項目 | High |
-| 自動化 (Automation) | full ただし git 自動保存はオフ | 「git 関連は行わない」 | High |
+| 自動化 (Automation) | full（git 自動保存あり。2026-12-06 変更） | 当初は「git 関連は行わない」。2026-12-06 にユーザーの依頼で git 管理と自動保存を有効化 | High |
 
 ## 口調（Personality）
 | 次元 | 位置 | 根拠 |
@@ -48,7 +48,7 @@ personality.enabled: false（中立・丁寧の既定のまま）
 
 ## プラットフォーム
 - Tier: Claude Code（Claudian 経由・Vault 直下で動作）
-- 自動化: full（ただし git 自動保存・git init は行わない）
+- 自動化: full（git 管理・自動保存あり。push はユーザーの依頼時のみ）
 
 ## 有効な機能ブロック
 - [x] wiki-links（必須）
@@ -83,7 +83,7 @@ personality.enabled: false（中立・丁寧の既定のまま）
 ## 生成パラメータ
 - フォルダ: 00_受信箱 / メモ / 地図 / 保管 / self / templates / ops / manual
 - スキル: 16 本（skill-sources から複製。説明文を日本語化）
-- フック: session-orient.sh（構造確認）、validate-note.sh（スキーマ確認）。git 自動保存なし
+- フック: session-orient.sh（構造確認）、validate-note.sh（スキーマ確認）。git 自動保存はプラグインの auto-commit.sh（Write 時のみ動作）
 - テンプレート: メモ、地図、資料（取り込み用）、観察
 - トポロジー: skills（fork コンテキスト）
-- 省略: qmd / MCP 設定 / git init / auto-commit
+- 省略: qmd / MCP 設定（git init と auto-commit は 2026-12-06 に追加）
