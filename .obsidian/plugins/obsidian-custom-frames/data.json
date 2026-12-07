@@ -1,0 +1,29 @@
+{
+  "frames": [
+    {
+      "url": "https://chatgpt.com/",
+      "displayName": "ChatGPT",
+      "icon": "brain",
+      "hideOnMobile": true,
+      "addRibbonIcon": true,
+      "openInCenter": false,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    },
+    {
+      "url": "https://notebooklm.google.com/",
+      "displayName": "NotebookLM",
+      "icon": "square-letter-n",
+      "hideOnMobile": true,
+      "addRibbonIcon": true,
+      "openInCenter": false,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    }
+  ],
+  "padding": 5
+}
