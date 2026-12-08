@@ -14,4 +14,6 @@
 # --- 開くたびに変わるファイル ---
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+# 最近開いたファイルの一覧（ファイル名に個人情報が入りうる）
+.obsidian/plugins/recent-files-obsidian/data.json
 .trash/
