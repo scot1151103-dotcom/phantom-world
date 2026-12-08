@@ -1,10 +1,17 @@
 ---
 description: 会話に貼った内容は記録に残り、送信される。公式は .env や secrets フォルダの読み取りを拒否ルールで禁止する例を示すが、スクリプト経由の読み取りには効かないので、作業フォルダに置かないことも合わせる。
-topics: ["[[Claude Code の頼み方]]"]
+topics:
+  - "[[Claude Code の頼み方]]"
 試した日: 2026-12-08
 結果: 未検証
-関連メモ: ["[[仕事の情報は中身を確かめてから Claude Code に渡す]]", "[[必ず守らせたいことは CLAUDE.md ではなく hooks や permissions.deny で強制する]]"]
-tags: [Claude, ClaudeCode, 安全, 権限]
+関連メモ:
+  - "[[仕事の情報を入れる前に、学習に使われる設定がオフになっているか確かめる]]"
+  - "[[必ず守らせたいことは CLAUDE.md ではなく hooks や permissions.deny で強制する]]"
+tags:
+  - Claude
+  - ClaudeCode
+  - 安全
+  - 権限
 出典: https://youtu.be/H9sbLLxtb5w
 ---
 
@@ -31,7 +38,7 @@ tags: [Claude, ClaudeCode, 安全, 権限]
 資料: [[2026-12-08-claude-code-NG行動20選]]
 
 関連メモ:
-- [[仕事の情報は中身を確かめてから Claude Code に渡す]] -- 認証情報以外の、仕事の機密情報の扱い
+- [[仕事の情報を入れる前に、学習に使われる設定がオフになっているか確かめる]] -- 認証情報以外の、仕事の機密情報の扱い
 - [[必ず守らせたいことは CLAUDE.md ではなく hooks や permissions.deny で強制する]] -- deny の書き方と、この Vault で試した結果
 
 テーマ:
