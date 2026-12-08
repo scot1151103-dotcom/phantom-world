@@ -22,7 +22,7 @@ tags: [Claude, ClaudeCode, スキル, デザイン, Web]
 
 色が気に入らなければ、theme-factory と組み合わせて変えられる。
 
-**この環境では**：frontend-design は anthropics/skills にも公式プラグインのマーケットにもある。まだ入っていない（2026-12-08 に、入れるかどうかを相談中）。
+**この環境では**：frontend-design は anthropics/skills にも公式プラグインのマーケットにもある。2026-12-08 に公式マーケットからプラグイン（v1.1.1、ユーザー単位）として入れた。まだ使ってはいない。
 
 ---
 

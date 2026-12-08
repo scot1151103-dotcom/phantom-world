@@ -37,7 +37,7 @@ type: moc
 - [[claude-code-setup にフォルダを見せると、フック・スキル・MCP などの自動化案を出してくれる]] -- 13選の13
 
 ## 読み方のヒント
-- **この環境で入っているかどうか**（2026-12-08 時点）：docx・xlsx・pptx・pdf・skill-creator は入っている。/loop とスケジュールは最初からある。theme-factory・canvas-design・frontend-design・web-artifacts-builder・doc-coauthoring・claude-md-management・claude-code-setup はまだ入っていない。
+- **この環境で入っているかどうか**（2026-12-08 時点）：docx・xlsx・pptx・pdf・skill-creator・frontend-design は入っている（frontend-design は 2026-12-08 に追加）。/loop とスケジュールは最初からある。13選以外では superpowers（プラグイン）と handoff（個人用スキル）も同じ日に入れた。theme-factory・canvas-design・web-artifacts-builder・doc-coauthoring・claude-md-management・claude-code-setup はまだ入っていない。
 - 「手順を先に詰める」スキルが多い：canvas-design（方針のすり合わせ）、doc-coauthoring（10個の質問）、claude-code-setup（まず提案だけ）。[[いきなり作らせず、計画モードで計画を出させて確認してから作らせる]] と同じ考え方。
 - 関連する地図：頼み方全般は [[Claude Code の頼み方]]、CLAUDE.md は [[CLAUDE.md の書き方]]。
 
