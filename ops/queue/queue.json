@@ -251,26 +251,28 @@
     {
       "id": "claim-021",
       "type": "claim",
-      "status": "pending",
+      "status": "done",
       "target": "ExcaliBrain はリンクに親・子などの関係を書くと、リンク先を上下左右に並べて見せる",
       "classification": "closed",
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/ExcaliBrain はリンクに親・子などの関係を書くと、リンク先を上下左右に並べて見せる.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "verify",
-      "completed_phases": ["create", "reflect", "reweave"]
+      "current_phase": null,
+      "completed_phases": ["create", "reflect", "reweave", "verify"],
+      "completed": "2026-12-09T05:09:01Z"
     },
     {
       "id": "claim-022",
       "type": "claim",
-      "status": "pending",
+      "status": "done",
       "target": "ExcaliBrain の上下左右に割り当てる言葉は設定で変えられ、similar や opposes のような意味で書ける",
       "classification": "closed",
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/ExcaliBrain の上下左右に割り当てる言葉は設定で変えられ、similar や opposes のような意味で書ける.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "verify",
-      "completed_phases": ["create", "reflect", "reweave"]
+      "current_phase": null,
+      "completed_phases": ["create", "reflect", "reweave", "verify"],
+      "completed": "2026-12-09T05:09:01Z"
     },
     {
       "id": "claim-023",
