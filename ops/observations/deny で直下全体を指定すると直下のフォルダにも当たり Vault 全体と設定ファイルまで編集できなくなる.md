@@ -1,7 +1,7 @@
 ---
 description: 直下のファイルだけを守るつもりで deny に Edit(/*) を入れたら、gitignore と同じ解釈で直下のフォルダも対象になり、メモ/・ops/・.claude/ まで編集できなくなった。設定ファイルも直せず、ユーザーに手で直してもらった。
 category: friction
-status: pending
+status: archived
 observed: 2026-12-05
 ---
 
@@ -23,3 +23,7 @@ observed: 2026-12-05
 - deny を足したら、必ず「止まってほしい場所」と「止まってほしくない場所（メモ/ と .claude/settings.json）」の両方を試してから次へ進む。
 - `.claude/` を禁止に巻き込むと、エージェントは自分で元に戻せなくなる。設定を変える前に、ユーザーが手で戻す方法を伝えておく。
 - 関連：[[必ず守らせたいことは CLAUDE.md ではなく hooks や permissions.deny で強制する]]
+
+## 保管（2026-12-09）
+
+/rethink で 案B（権限設定の教訓を方法論メモにする） を提案したが、ユーザーの判断で実施せず保管に回した。同じ問題がまた起きたら status を pending に戻して再検討する。

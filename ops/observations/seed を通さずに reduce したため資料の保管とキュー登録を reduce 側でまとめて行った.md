@@ -1,7 +1,7 @@
 ---
 description: 資料を /seed でキューに載せずに直接 /reduce したので、抽出タスク（extract）も next_claim_start も無く、資料の 保管/ への移動とキュー登録を reduce の後処理として手で行った。
 category: process-gap
-status: pending
+status: archived
 observed: 2026-12-05
 ---
 
@@ -16,3 +16,7 @@ observed: 2026-12-05
 - 資料の 保管/ への移動を reduce の最後に行った
 
 困ったのは、どこまでが reduce の仕事でどこからが seed の仕事かが曖昧になること。手順として「受信箱から直接 reduce する場合の後処理」を reduce スキルか manual に書いておくか、reduce 実行時に seed を先に呼ぶようにするとよさそう。
+
+## 保管（2026-12-09）
+
+/rethink で 案C（受信箱から直接 reduce したときの後処理を方法論メモにする） を提案したが、ユーザーの判断で実施せず保管に回した。同じ問題がまた起きたら status を pending に戻して再検討する。

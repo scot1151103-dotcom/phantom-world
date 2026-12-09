@@ -324,16 +324,15 @@ If Phase 2 identified content-impacting changes:
    ```
 
 2. **Folder migration:** Move files to new locations
+   - この Vault では、ファイルの移動・名前の変更は**必ず起動中の Obsidian 経由**で行う（Obsidian がリンクを自動で直すため）。`git mv`、シェルの `mv`、コピーして削除、は使わない。git の履歴は自動コミットで残る。
    ```bash
-   # Use git mv to preserve history
-   git mv "old/path/file.md" "new/path/file.md"
+   # ファイル1件（Vault からの相対パス、拡張子つき）
+   obsidian vault="phantom world" move path="old/path/file.md" to="new/path/file.md"
    ```
+   - フォルダは `obsidian vault="phantom world" eval code="..."` で `app.vault.getAbstractFileByPath(元のパス)` を取り、`await app.fileManager.renameFile(folder, 新しいパス)` を使う（`app.vault.rename` はリンクを直さないので使わない）。移動先が既にないことを先に確かめる。
+   - Obsidian に接続できないときは、シェルで代わりに移動せず、止めてユーザーに伝える。
 
-3. **Link updates:** Update all wiki links affected by renames
-   ```bash
-   # Use rename script if available
-   ops/scripts/rename-note.sh "old name" "new name"
-   ```
+3. **Link updates:** Obsidian 経由で移動すればリンクは自動で直る。移動のあと、移動したメモへのリンクが切れていないかを Grep で確かめる。
 
 4. **MOC restructuring:** Merge/split MOCs as needed
    - For splits: create sub-MOCs, move Core Ideas, update parent

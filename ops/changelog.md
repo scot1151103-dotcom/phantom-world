@@ -4,6 +4,10 @@ description: 運用の仕組み（hook・スキル・雛形・設定）を変え
 
 # 変更履歴
 
+## 2026-12-09 /refactor のファイル移動を Obsidian 経由に変更
+- 変更：`.claude/skills/refactor/SKILL.md` の Phase 4「Folder migration」「Link updates」。`git mv` をやめ、`obsidian move`（ファイル）と `app.fileManager.renameFile`（フォルダ）を使うよう書き換えた
+- 理由：Vault のルールでは移動・改名は Obsidian 経由（リンクが自動で直る）。`git mv` ではリンクが直らない
+
 ## 2026-12-09 スキルの git の説明を CLAUDE.md に合わせた（/rethink 案G）
 - 変更：`.claude/skills/` の16スキルの「git は使わない：commit、git init、自動保存は行わない」の1行を、「書き込みのたびに自動でコミットされる。Edit や Bash だけで変えたときは最後に git add と git commit。git init と push は依頼されたときだけ」に置き換えた。`.claude/hooks/validate-note.sh` の説明文から「git は使わない」を外した
 - 理由：CLAUDE.md 第0章と `ops/config.yaml`（`git.auto_commit: true`、2026-12-06 から）が正で、スキル側の説明が古いまま残っていた

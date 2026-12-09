@@ -1,7 +1,7 @@
 ---
 description: 2026-12-09 の ExcaliBrain の資料（リンクに関係性を書く）は AI の話ではなく Obsidian のリンク設計の話で、既存の4つの地図（AI活用の試行・CLAUDE.md の書き方・Claude Code の頼み方・Claude Code のスキル）のどれにも合わず、取り出す前に置き場所を決める必要が出た。
 category: process-gap
-status: pending
+status: archived
 observed: 2026-12-09
 ---
 
@@ -23,3 +23,7 @@ observed: 2026-12-09
 - Vault のテーマを「AI活用＋その記録の仕方」に広げると `self/identity.md` に明記する
 
 今回はユーザーに選んでもらう。同じことが続くようなら `/rethink` で基準を決めたい。
+
+## 保管（2026-12-09）
+
+/rethink で 案E。地図「Obsidian でのメモのつなぎ方」ができて解決済み を提案したが、ユーザーの判断で実施せず保管に回した。同じ問題がまた起きたら status を pending に戻して再検討する。

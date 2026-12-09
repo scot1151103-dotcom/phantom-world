@@ -1,7 +1,8 @@
 ---
 description: Ars Contexta の auto-commit.sh は PostToolUse の matcher が Write だけなので、既存ファイルを Edit で直してもその場ではコミットされない。変更は次に Write が動いたときに git add -A でまとめて記録される。
 category: surprise
-status: pending
+status: implemented
+implemented_in: .claude/skills/*/SKILL.md
 observed: 2026-12-06
 ---
 
@@ -21,3 +22,7 @@ observed: 2026-12-06
 
 - Vault 側の `.claude/settings.json` に、Edit でも auto-commit を動かす PostToolUse hook を足す（プラグインの script を Vault の .claude/hooks/ に複製して呼ぶ）。
 - または、CLAUDE.md の説明を「新しいファイルを書き込んだときに、それまでの変更をまとめて記録する」に合わせる。
+
+## 対応（2026-12-09、/rethink 案G）
+
+16スキルの git の説明に「自動コミットは Write のときだけ動くので、Edit や Bash だけで変更したときは作業の最後に git add と git commit する」と書いた。プラグインの matcher 自体は変えていない。
