@@ -1,5 +1,5 @@
 ---
-description: Excalidraw プラグインの作者 Zsolt が作った ExcaliBrain は、前提として Dataview が必要。本文に `parent:: [[リンク先]]` のように書くと、開いているメモを中心に親を上、子を下、仲間を左、反対を右に並べる。関係を書かないリンクは全部「子」として下に並ぶ。
+description: Excalidraw プラグインの作者 Zsolt が作った ExcaliBrain は、前提として Dataview が必要。本文に「parent:: とリンク」のように書くと、開いているメモを中心に親を上、子を下、仲間を左、反対を右に並べる。関係を書かないリンクは全部「子」として下に並ぶ。
 topics: ["[[Obsidian でのメモのつなぎ方]]"]
 試した日: 2026-12-09
 結果: 未検証

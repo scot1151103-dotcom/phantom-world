@@ -208,6 +208,102 @@
       "created": "2026-12-05T12:01:30Z",
       "current_phase": "reweave",
       "completed_phases": ["create", "reflect"]
+    },
+    {
+      "id": "claim-018",
+      "type": "claim",
+      "status": "pending",
+      "target": "リンクは慣れるまではたくさん付けてよいが、慣れた後は付けすぎがノイズになり見返さなくなる",
+      "classification": "closed",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/リンクは慣れるまではたくさん付けてよいが、慣れた後は付けすぎがノイズになり見返さなくなる.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
+    },
+    {
+      "id": "claim-019",
+      "type": "claim",
+      "status": "pending",
+      "target": "リンクの価値はリンク先のタイトルで決まり、主張が分かるタイトルに直すと開いて読む気になる",
+      "classification": "closed",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/リンクの価値はリンク先のタイトルで決まり、主張が分かるタイトルに直すと開いて読む気になる.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
+    },
+    {
+      "id": "claim-020",
+      "type": "claim",
+      "status": "pending",
+      "target": "リンクは線だけより向きあり、向きありより関係の意味つきの方が一目で分かる",
+      "classification": "closed",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/リンクは線だけより向きあり、向きありより関係の意味つきの方が一目で分かる.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
+    },
+    {
+      "id": "claim-021",
+      "type": "claim",
+      "status": "pending",
+      "target": "ExcaliBrain はリンクに親・子などの関係を書くと、リンク先を上下左右に並べて見せる",
+      "classification": "closed",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/ExcaliBrain はリンクに親・子などの関係を書くと、リンク先を上下左右に並べて見せる.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
+    },
+    {
+      "id": "claim-022",
+      "type": "claim",
+      "status": "pending",
+      "target": "ExcaliBrain の上下左右に割り当てる言葉は設定で変えられ、similar や opposes のような意味で書ける",
+      "classification": "closed",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/ExcaliBrain の上下左右に割り当てる言葉は設定で変えられ、similar や opposes のような意味で書ける.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
+    },
+    {
+      "id": "claim-023",
+      "type": "claim",
+      "status": "pending",
+      "target": "リンクの関係は最初は親と子の2つだけから始め、4方向すべては後回しにする",
+      "classification": "closed",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/リンクの関係は最初は親と子の2つだけから始め、4方向すべては後回しにする.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
+    },
+    {
+      "id": "claim-024",
+      "type": "claim",
+      "status": "pending",
+      "target": "ExcaliBrain で同じ方向に並んだメモ同士は、直接リンクしていなくても関係に気づけるという",
+      "classification": "open",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/ExcaliBrain で同じ方向に並んだメモ同士は、直接リンクしていなくても関係に気づけるという.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
+    },
+    {
+      "id": "claim-025",
+      "type": "claim",
+      "status": "pending",
+      "target": "ExcaliBrain は2次元しか表せないので、話者は具体と抽象の関係だけ矢印の色と太さで区別している",
+      "classification": "open",
+      "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
+      "file": "メモ/ExcaliBrain は2次元しか表せないので、話者は具体と抽象の関係だけ矢印の色と太さで区別している.md",
+      "created": "2026-12-09T00:00:00Z",
+      "current_phase": "reflect",
+      "completed_phases": ["create"]
     }
   ],
   "maintenance_conditions": {

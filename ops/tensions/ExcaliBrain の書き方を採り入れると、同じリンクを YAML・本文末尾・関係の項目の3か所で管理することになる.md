@@ -1,5 +1,5 @@
 ---
-description: ExcaliBrain は本文に `parent:: [[...]]` のような Dataview のインライン項目で関係を書く方式だが、この Vault は YAML の `topics`・`関連メモ` と本文末尾のリンク一覧の2か所で関係を書いており、採り入れると3か所目が増える。
+description: ExcaliBrain は本文に「parent:: とリンク」のような Dataview のインライン項目で関係を書く方式だが、この Vault は YAML の `topics`・`関連メモ` と本文末尾のリンク一覧の2か所で関係を書いており、採り入れると3か所目が増える。
 category: tension
 status: open
 observed: 2026-12-09
