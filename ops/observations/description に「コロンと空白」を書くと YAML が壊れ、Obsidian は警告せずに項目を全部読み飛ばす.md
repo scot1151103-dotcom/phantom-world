@@ -1,7 +1,7 @@
 ---
 description: 2026-12-09、ExcaliBrain のメモの description に「parent の直後にコロン2つと空白」を含む文を引用符なしで書いたため、YAML の読み込みが失敗し、topics などすべての項目が Obsidian・Dataview・ExcaliBrain から見えなくなっていた。警告は出ず、ExcaliBrain の検証中に偶然見つかった。
 category: friction
-status: pending
+status: implemented
 observed: 2026-12-09
 ---
 
@@ -28,3 +28,11 @@ observed: 2026-12-09
 ## 再発であること
 
 同じ問題は 2026-12-05 にも起きていた（[[description が @ で始まるか途中にコロンと空白を含むと YAML として読めなくなる]]）。そのときの対応案（引用符で囲む決まり、YAML として読めるかの確認）がまだ実施されていないため、2回目が起きた。`/rethink` では2件をまとめて扱う。
+
+## 対応（2026-12-09、/rethink 案A）
+
+- `.claude/hooks/check-yaml.sh` を追加し、`.claude/settings.json` の PostToolUse（Write|Edit）に登録した。知識ベースの範囲の .md を書くたびに点検し、危ない書き方があれば警告する（止めはしない）。
+- `scripts/queries/yaml-risky.sh` で同じ点検をまとめて実行できる。中身は `scripts/queries/yaml-check.js`（パッケージ不要、node のみ）。
+- `/verify` の YAML の確認で、このスクリプトを使うよう1行足した。
+- `templates/` の4つの `_schema` に `yaml_rule`（値を引用符で囲む条件）を足した。
+- 未実施：CLAUDE.md 第4章の例 `description: タイトルに無い…` を引用符つきに直すこと（CLAUDE.md は deny で保護されているため、ユーザーの手作業）。

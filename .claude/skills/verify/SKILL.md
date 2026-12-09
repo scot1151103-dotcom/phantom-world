@@ -193,6 +193,8 @@ If the vault has templates with `_schema` blocks, read the `_schema` from the re
 |-------|------|----------|
 | Frontmatter delimiters | Must start with `---` and close with `---` | FAIL |
 | Valid YAML | Must parse without errors | FAIL |
+
+- この Vault では、YAML の確認に `bash scripts/queries/yaml-risky.sh` を実行する（何も出なければ合格。出た行は FAIL）。Grep だけでは YAML が壊れていても気づけない（2026-12-05・12-09 に再発）。
 | No unknown fields | Fields not in the template | WARN |
 
 **Domain-specific field enums (WARN if invalid):**

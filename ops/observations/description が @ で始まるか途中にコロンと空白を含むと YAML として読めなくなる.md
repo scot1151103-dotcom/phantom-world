@@ -1,7 +1,7 @@
 ---
 description: /verify で17件を js-yaml で読んだところ、先頭が @ の description と、途中に「paths の後のコロンと空白」を含む description の2件が構文エラーになった。引用符なしで書く今のやり方では、コード由来の文字が入ると起きやすい。
 category: friction
-status: pending
+status: implemented
 observed: 2026-12-05
 ---
 
@@ -23,3 +23,11 @@ CLAUDE.md や Claude Code についてのメモでは、`@`、`: `、` #`、`*` 
 なお、この観察メモのファイル名を最初「: 」を含む形で保存しようとして Windows で失敗した。ファイル名に使えない文字（CLAUDE.md 第4章）はタイトルにも入れないよう注意がいる。
 
 どれにするかは `/rethink` で判断したい。
+
+## 対応（2026-12-09、/rethink 案A）
+
+- `.claude/hooks/check-yaml.sh` を追加し、`.claude/settings.json` の PostToolUse（Write|Edit）に登録した。知識ベースの範囲の .md を書くたびに点検し、危ない書き方があれば警告する（止めはしない）。
+- `scripts/queries/yaml-risky.sh` で同じ点検をまとめて実行できる。中身は `scripts/queries/yaml-check.js`（パッケージ不要、node のみ）。
+- `/verify` の YAML の確認で、このスクリプトを使うよう1行足した。
+- `templates/` の4つの `_schema` に `yaml_rule`（値を引用符で囲む条件）を足した。
+- 未実施：CLAUDE.md 第4章の例 `description: タイトルに無い…` を引用符つきに直すこと（CLAUDE.md は deny で保護されているため、ユーザーの手作業）。
