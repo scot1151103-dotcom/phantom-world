@@ -1,5 +1,5 @@
 ---
-description: ExcaliBrain の設定には方向ごとの言葉の一覧があり、初期設定は上が parent・up・origin、下が child・down・contributes to、左が friend・similar・supports、右が opposes・disadvantages・missing・cons など。大文字小文字は区別されず、自分が書きやすい言葉を足せる。話者は左に similar をよく使っている。
+description: ExcaliBrain の設定には方向ごとの言葉の一覧があり、初期設定は上が parent・up・origin、下が child・down・contributes to、左が friend・similar・supports、右が opposes・disadvantages・missing・cons など。大文字小文字は区別されず、書きやすい言葉を足せる。
 topics: ["[[Obsidian でのメモのつなぎ方]]"]
 試した日: 2026-12-09
 結果: 未検証

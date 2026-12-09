@@ -218,8 +218,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/リンクは慣れるまではたくさん付けてよいが、慣れた後は付けすぎがノイズになり見返さなくなる.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     },
     {
       "id": "claim-019",
@@ -230,8 +230,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/リンクの価値はリンク先のタイトルで決まり、主張が分かるタイトルに直すと開いて読む気になる.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     },
     {
       "id": "claim-020",
@@ -242,8 +242,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/リンクは線だけより向きあり、向きありより関係の意味つきの方が一目で分かる.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     },
     {
       "id": "claim-021",
@@ -254,8 +254,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/ExcaliBrain はリンクに親・子などの関係を書くと、リンク先を上下左右に並べて見せる.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     },
     {
       "id": "claim-022",
@@ -266,8 +266,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/ExcaliBrain の上下左右に割り当てる言葉は設定で変えられ、similar や opposes のような意味で書ける.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     },
     {
       "id": "claim-023",
@@ -278,8 +278,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/リンクの関係は最初は親と子の2つだけから始め、4方向すべては後回しにする.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     },
     {
       "id": "claim-024",
@@ -290,8 +290,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/ExcaliBrain で同じ方向に並んだメモ同士は、直接リンクしていなくても関係に気づけるという.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     },
     {
       "id": "claim-025",
@@ -302,8 +302,8 @@
       "batch": "2026-12-09-obsidian-リンクに関係性を書く-excalibrain",
       "file": "メモ/ExcaliBrain は2次元しか表せないので、話者は具体と抽象の関係だけ矢印の色と太さで区別している.md",
       "created": "2026-12-09T00:00:00Z",
-      "current_phase": "reflect",
-      "completed_phases": ["create"]
+      "current_phase": "reweave",
+      "completed_phases": ["create", "reflect"]
     }
   ],
   "maintenance_conditions": {
