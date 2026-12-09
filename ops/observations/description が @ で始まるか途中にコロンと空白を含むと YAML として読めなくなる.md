@@ -30,4 +30,4 @@ CLAUDE.md や Claude Code についてのメモでは、`@`、`: `、` #`、`*` 
 - `scripts/queries/yaml-risky.sh` で同じ点検をまとめて実行できる。中身は `scripts/queries/yaml-check.js`（パッケージ不要、node のみ）。
 - `/verify` の YAML の確認で、このスクリプトを使うよう1行足した。
 - `templates/` の4つの `_schema` に `yaml_rule`（値を引用符で囲む条件）を足した。
-- 未実施：CLAUDE.md 第4章の例 `description: タイトルに無い…` を引用符つきに直すこと（CLAUDE.md は deny で保護されているため、ユーザーの手作業）。
+- 実施済み（2026-12-09）：CLAUDE.md 第4章の例を `description: "タイトルに無い…"` と引用符つきに直した（CLAUDE.md は deny で保護されているため、ユーザーが手作業で修正）。
