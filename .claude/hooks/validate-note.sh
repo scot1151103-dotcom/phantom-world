@@ -1,5 +1,5 @@
 #!/bin/bash
-# メモ/ 内のファイルを書いたとき、必須項目が揃っているか確認する（警告のみ。git は使わない）
+# メモ/ 内のファイルを書いたとき、必須項目が揃っているか確認する（警告のみ。作業を止めない）
 INPUT=$(cat)
 FILE=$(printf '%s' "$INPUT" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log((JSON.parse(s).tool_input||{}).file_path||"")}catch(e){console.log("")}})' 2>/dev/null)
 [ -z "$FILE" ] && exit 0

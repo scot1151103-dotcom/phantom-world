@@ -13,7 +13,7 @@ model: sonnet
 - 語彙は `ops/derivation-manifest.md` に従う：notes は `メモ/`、inbox は `00_受信箱/`、archive は `保管/`、MOC は `地図/`（ハブは `地図/ハブ.md`）。
 - テンプレートは `templates/メモ.md`、`templates/地図.md`、`templates/資料.md`。YAML のキー名（description, topics など）は変更しない。メモには `試した日`・`結果`・`関連メモ`・`tags`（リスト形式）も含める。
 - **対象外**：Vault 直下の既存ノート（日記 `2026-*.md`、就職活動・履歴書・職務経歴書、`obsidian/`、PDF、画像、その他の既存 .md）は、読み取り・編集・移動・取り込みを一切しない。`ops/derivation-manifest.md` の `protected_paths` を必ず守る。
-- **git は使わない**：commit、git init、自動保存は行わない。
+- **git**：書き込みのたびに自動でコミットされる（`ops/config.yaml` の `git.auto_commit: true` と `.arscontexta`）。自動コミットは Write のときだけ動くので、Edit や Bash だけで変更したときは、作業の最後に変更したファイルを `git add` して `git commit` する。`git init` と push（GitHub への送信）は依頼されたときだけ行う。
 - qmd（意味検索）と MCP は未導入。`mcp__qmd__*` が使えない場合は Grep / Glob で代替する。
 - 大きな作業（複数ファイルの変更・移動・削除）は、先に手順を示して承認を待つ。
 
