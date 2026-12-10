@@ -9,7 +9,7 @@ AIで何ができるか・どう使うかを、調べたり試したりした内
 - 作業が終わったら「何をしたか／作成・変更・削除したファイル／うまくいかなかったこと・残課題」を簡潔に報告する。
 - ユーザーが Esc で止めたら方向違いの合図。止まった時点までの内容を伝え、**勝手に再開せず**指示を待つ。
 - 新しい作業を始めるときは、作業内容が分かる名前のフォルダを作って行う。別作業のフォルダのファイルを変更・削除する前には確認する。
-- git で管理する。書き込みのたびに自動で記録する（`.arscontexta` と `ops/config.yaml` で有効）。GitHub への push は依頼されたときだけ行う。
+- git で管理する（`.arscontexta` と `ops/config.yaml` で有効）。自動コミットは新しいファイルの書き込み（Write）のときだけ動くので、Edit や Bash だけで変更したときは、作業の最後に `git add` と `git commit` で記録する。GitHub への push は依頼されたときだけ行う。
 - qmd などの外部ツール・npm パッケージのインストール、MCP 設定の追加は、ユーザーの明示的な依頼があるまでしない。
 
 ## 1. 自動処理の対象外（重要）
@@ -24,6 +24,8 @@ Vault 直下の次のものは、この知識ベースの一部ではありま�
 `/reduce`、`/reflect`、`/reweave`、`/verify`、`/graph`、`/stats`、`/ralph`、`/pipeline` などの処理は、下の「対象範囲」だけを見ること。
 
 **対象範囲**：`00_受信箱/`、`メモ/`、`地図/`、`保管/`、`self/`、`templates/`、`ops/`、`manual/`
+
+Vault 直下のファイル（.md・.pdf・画像など）と `obsidian/` は、`.claude/settings.json` の `permissions.deny` で編集できないようにしてある（この CLAUDE.md も対象）。編集が必要なときは、ユーザーに deny を一時的に外してもらう。
 
 ## 2. セッションの進め方（orient → work → persist）
 
@@ -99,7 +101,7 @@ tags: [Claude, スキル]   # 既存 Vault と同じリスト形式の tags プ�
 
 処理深度は **standard**。重要な資料は丁寧に（`deep`）、量が多いときは `quick` に、`ops/config.yaml` の `processing.depth` で切り替える。
 
-その他のコマンド：`/next`（次の一手）、`/stats`、`/graph`、`/tasks`、`/validate`、`/learn`、`/remember`、`/rethink`、`/refactor`。プラグインのコマンドは `/arscontexta:health`、`/arscontexta:help`、`/arscontexta:ask`、`/arscontexta:architect` など。
+その他のコマンド：`/next`（次の一手）、`/stats`、`/graph`、`/tasks`、`/validate`、`/learn`、`/remember`、`/rethink`、`/refactor`。プラグインのコマンドは `/arscontexta:health`、`/arscontexta:help`、`/arscontexta:ask`、`/arscontexta:architect` など。各コマンドの使い方は `manual/skills.md`、全体の説明は `manual/manual.md` を参照。
 
 ## 7. 発見しやすさ（discovery-first）
 
@@ -118,6 +120,7 @@ tags: [Claude, スキル]   # 既存 Vault と同じリスト形式の tags プ�
   - `failed-trials.sh`：結果が「いかなかった」のメモ（失敗の振り返り用）
   - `untested-memos.sh`：結果が「未検証」のまま残っているメモ
   - `orphan-memos.sh`：どの地図にも載っていないメモ
+  - `yaml-risky.sh`：YAML が壊れやすい書き方（引用符なしの「: 」など）をしているファイル
 - 実行は `bash scripts/queries/<名前>.sh`。
 
 ## 9. 保守（条件ベース）
@@ -128,7 +131,7 @@ tags: [Claude, スキル]   # 既存 Vault と同じリスト形式の tags プ�
 |------|------|
 | `00_受信箱/` に5件以上 | `/reduce` か `/pipeline` |
 | 地図に載っていないメモが3件以上 | `/reflect` |
-| 観察が10件以上、矛盾が5件以上 | `/rethink` |
+| status が pending の観察が10件以上、または status が open の矛盾が5件以上 | `/rethink` |
 | 30日以上更新がなくリンクが少ないメモ | `/reweave` |
 | 結果が「未検証」のまま古いメモ | 試して結果を書くよう提案 |
 
@@ -149,12 +152,4 @@ tags: [Claude, スキル]   # 既存 Vault と同じリスト形式の tags プ�
 
 ## 12. 導出の根拠（要約）
 
-粒度 atomic、構成 flat、リンク explicit 中心、処理 standard、ナビゲーション 3階層、保守 condition-based、スキーマ moderate、自動化 full。Personal Assistant を土台に Research の要素を少し足した構成。詳細は `ops/derivation.md` と `ops/methodology/derivation-rationale.md`。
-
-## 13. 作成直後のスキル（有効化待ち）
-
-次のスキルは初期設定で作成されました。Claude Code（Claudian）を再起動すると使えるようになります。
-
-`/reduce` `/reflect` `/reweave` `/verify` `/validate` `/seed` `/ralph` `/pipeline` `/tasks` `/stats` `/graph` `/next` `/learn` `/remember` `/rethink` `/refactor`（作成日：2026-12-05）
-
-使い方の説明は `manual/manual.md` を参照。
+粒度 atomic、構成 flat、リンク explicit+implicit（意味検索が未導入のため explicit 中心）、処理 standard、ナビゲーション 3階層、保守 condition-based、スキーマ moderate、自動化 full。Personal Assistant を土台に Research の要素を少し足した構成。詳細は `ops/derivation.md` と `ops/methodology/derivation-rationale.md`。
