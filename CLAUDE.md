@@ -22,6 +22,7 @@ Vault 直下の次のものは、この知識ベースの一部ではありま�
 - `obsidian/` フォルダ、画像（.webp など）、PDF
 - Vault 直下にある既存の .md すべて（`クロードが覚醒.md`、`クロードのスキル.md`、`Stream Deckのプラグインを作った.md`、`Obsidian 1週間マスター計画.md`、`Obsidian クイックスタート.md` など）
 - `.claude/skills/` の既存スキル（obsidian-markdown, obsidian-bases, obsidian-cli, json-canvas）
+- `Wiki/` フォルダ（メモから作った参照用のまとめ。更新は毎週の定期タスク「学習メモから Wiki を更新」だけが行う）
 
 `/reduce`、`/reflect`、`/reweave`、`/verify`、`/graph`、`/stats`、`/ralph`、`/pipeline` などの処理は、下の「対象範囲」だけを見ること。
 
