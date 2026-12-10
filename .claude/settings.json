@@ -1,6 +1,6 @@
 {
   "permissions": {
-    "deny": [ "Edit(/*.md)","Edit(/*.pdf)", "Edit(/*.webp)", "Edit(/*.png)", "Edit(/*.jpg)", "Edit(/*.jpeg)", "Edit(/*.txt)", "Edit(/*.docx)", "Edit(/*.xlsx)", "Edit(/*.canvas)", "Edit(/*.base)", "Edit(/obsidian/**)"]
+    "deny": [ "Edit(/*.pdf)", "Edit(/*.webp)", "Edit(/*.png)", "Edit(/*.jpg)", "Edit(/*.jpeg)", "Edit(/*.txt)", "Edit(/*.docx)", "Edit(/*.xlsx)", "Edit(/*.canvas)", "Edit(/*.base)", "Edit(/obsidian/**)"]
   },
   "hooks": {
     "SessionStart": [
