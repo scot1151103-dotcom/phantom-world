@@ -12,7 +12,7 @@ engine_version: "1.0.0"
 | 粒度 (Granularity) | atomic（1発見・1試行につき1メモ） | 「1件1メモで積み上げる」 | High |
 | 構成 (Organization) | flat（メモ/ は平置き。分類は地図とtagsで） | 既存 Vault の tags 運用に合わせる | Medium |
 | リンク (Linking) | explicit + implicit（意味検索は未導入のため explicit が中心） | 試行同士のつながりを残したい | Medium |
-| 処理 (Processing) | standard（Personal Assistant を土台に Research を少し足す） | 調べた内容を整理して積む | High |
+| 処理 (Processing) | moderate（処理の深さ processing.depth は standard。Personal Assistant を土台に Research を少し足す） | 調べた内容を整理して積む | High |
 | ナビゲーション | 3-tier（ハブ → 地図 → メモ） | 既定 | Inferred |
 | 保守 (Maintenance) | condition-based | 既定 | Inferred |
 | スキーマ (Schema) | moderate（description, テーマ, 試した日, 結果, 関連メモ, tags） | 指定された項目 | High |

@@ -4,6 +4,11 @@ description: 運用の仕組み（hook・スキル・雛形・設定）を変え
 
 # 変更履歴
 
+## 2026-12-10 derivation.md の「処理」の値を config に合わせた
+- 変更：`ops/derivation.md` の構成の次元の表で、処理 (Processing) の位置を `standard` から `moderate`（処理の深さ `processing.depth` は standard）に直した
+- 理由：`ops/config.yaml` と `ops/derivation-manifest.md` の `dimensions.processing` は `moderate`。derivation.md だけが処理の深さの言葉（standard）で書いており、/refactor がずれを「構成の変更」と取り違えるおそれがあった。実際の処理の深さ（`processing.depth: standard`）は変えていない
+- 戻し方：git の履歴からこのコミットを戻す
+
 ## 2026-12-09 /refactor のファイル移動を Obsidian 経由に変更
 - 変更：`.claude/skills/refactor/SKILL.md` の Phase 4「Folder migration」「Link updates」。`git mv` をやめ、`obsidian move`（ファイル）と `app.fileManager.renameFile`（フォルダ）を使うよう書き換えた
 - 理由：Vault のルールでは移動・改名は Obsidian 経由（リンクが自動で直る）。`git mv` ではリンクが直らない
