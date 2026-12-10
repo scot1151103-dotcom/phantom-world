@@ -18,7 +18,7 @@ Vault 直下の次のものは、この知識ベースの一部ではありま�
 
 - 日記（`2026-*.md`）、就職活動・履歴書・職務経歴書（.md と PDF）
 - `obsidian/` フォルダ、画像（.webp など）、PDF
-- - Vault 直下にある既存の .md すべて（`クロードが覚醒.md`、`クロードのスキル.md`、`Stream Deckのプラグインを作った.md`、`Obsidian 1週間マスター計画.md`、`Obsidian クイックスタート.md` など）
+- Vault 直下にある既存の .md すべて（`クロードが覚醒.md`、`クロードのスキル.md`、`Stream Deckのプラグインを作った.md`、`Obsidian 1週間マスター計画.md`、`Obsidian クイックスタート.md` など）
 - `.claude/skills/` の既存スキル（obsidian-markdown, obsidian-bases, obsidian-cli, json-canvas）
 
 `/reduce`、`/reflect`、`/reweave`、`/verify`、`/graph`、`/stats`、`/ralph`、`/pipeline` などの処理は、下の「対象範囲」だけを見ること。
