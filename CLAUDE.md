@@ -128,14 +128,8 @@ Vault 直下のファイル（.md・.pdf・画像など）と `obsidian/` は、
 - 溜まったら `/rethink` で見直す。設定の変更は `ops/config.yaml`、理由の記録は `ops/derivation.md`、機械可読の設定は `ops/derivation-manifest.md`。
 - 新しいスキルや hook を作るときは、`.claude/skills/<名前>/SKILL.md`（`context: fork`）、`.claude/hooks/` に追加し、既存のものを上書きしない。
 
-## 11. よくある落とし穴
-
-1. **集めるだけで処理しない**：`00_受信箱/` が溜まる。条件が出たら `/reduce` を提案する。
-2. **孤立メモ**：地図に載せず放置する。作ったら必ず地図に追加する。
-3. **description が空・貧弱**：後で見つからない。タイトルを言い換えず、情報を足す。
-4. **結果を書かない**：「試した」だけでは学びにならない。うまくいかなかった結果も残す。
-5. **既存ノートを巻き込む**：この Vault には既存の日記・就職関連のノートがある。自動処理の対象にしない（第1章）。
-
-## 12. 導出の根拠（要約）
-
-粒度 atomic、構成 flat、リンク explicit+implicit（意味検索が未導入のため explicit 中心）、処理 standard、ナビゲーション 3階層、保守 condition-based、スキーマ moderate、自動化 full。Personal Assistant を土台に Research の要素を少し足した構成。詳細は `ops/derivation.md` と `ops/methodology/derivation-rationale.md`。
+<!--
+人が読むための覚え書き（HTML コメントは Claude に渡る前に取り除かれ、コンテキストを使わない）。
+旧第11章「よくある落とし穴」は第1・4・5・7・9章の繰り返しだったため削除した（2026-12-11）。
+導出の根拠：粒度 atomic、構成 flat、リンク explicit+implicit（意味検索が未導入のため explicit 中心）、処理 standard、ナビゲーション 3階層、保守 condition-based、スキーマ moderate、自動化 full。Personal Assistant を土台に Research の要素を少し足した構成。詳細は `ops/derivation.md` と `ops/methodology/derivation-rationale.md`。
+-->
