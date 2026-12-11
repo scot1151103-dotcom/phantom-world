@@ -4,22 +4,27 @@ AIで何ができるか・どう使うかを、調べたり試したりした内
 
 ## 0. 最優先ルール（必ず守る）
 
+次の4項目（日本語・手順を先に見せる・報告・Esc）はグローバル設定と同じ内容。クラウドの作業でも効くように Vault 側にも残している。変えるときは両方を直す。
+
 - 応答はすべて **日本語**（丁寧・素直・中立な口調）で行う。
 - **大きな作業**（複数ファイルの変更、削除・移動、パッケージのインストール、元に戻しにくい操作）は、実行前に「何を・どの順番で・どのファイルに」を箇条書きで示し、承認を待つ。小さな作業はそのまま進めてよい。
 - 作業が終わったら「何をしたか／作成・変更・削除したファイル／うまくいかなかったこと・残課題」を簡潔に報告する。
 - ユーザーが Esc で止めたら方向違いの合図。止まった時点までの内容を伝え、**勝手に再開せず**指示を待つ。
-- git で管理する。自動コミットは新しいファイルを書き込んだ（Write）ときだけ動き、それまでの変更をまとめて記録する。Edit や Bash だけで変えたときは、作業の最後に手動でコミットする。GitHub への push は依頼されたときだけ行う。
+- この Vault では、作業ごとのフォルダは作らず、ファイルは第3章の振り分けに従って置く（グローバル設定の「作業ごとにフォルダを分ける」「作業フォルダは my-workspace」より、こちらを優先する）。新しいフォルダが必要なときは、作る前に確認する。
+- git で管理する（`.arscontexta` と `ops/config.yaml` で有効）。自動コミットは新しいファイルの書き込み（Write）のときだけ動くので、Edit や Bash だけで変更したときは、作業の最後に `git add` と `git commit` で記録する。GitHub への push は依頼されたときだけ行う。
 - qmd などの外部ツール・npm パッケージのインストール、MCP 設定の追加は、ユーザーの明示的な依頼があるまでしない。
 
 ## 1. 自動処理の対象外（重要）
 
-Vault 直下のファイルすべてと `obsidian/` フォルダ（日記 `2026-*.md`、就職活動・履歴書・職務経歴書、既存のノート、PDF、画像など）は、この知識ベースの一部ではありません。**読み取り・編集・移動・削除・取り込み・リンク付けを自動処理でしてはいけません**（ユーザーが明示的に頼んだときだけ触れる）。編集は `.claude/settings.json` の `permissions.deny` で技術的にも禁止しています。範囲の定義は `ops/derivation-manifest.md` の `protected_paths` と同じです。
+Vault 直下のファイルすべてと `obsidian/` フォルダ（日記 `2026-*.md`、就職活動・履歴書・職務経歴書、既存のノート、PDF、画像など）は、この知識ベースの一部ではありません。**読み取り・編集・移動・削除・取り込み・リンク付けを自動処理でしてはいけません**（ユーザーが明示的に頼んだときだけ触れる）。範囲の定義は `ops/derivation-manifest.md` の `protected_paths` と同じです。
 
-`.claude/skills/` の既存スキル（obsidian-markdown, obsidian-bases, obsidian-cli, json-canvas）も変更しない。
+`.claude/skills/` の既存スキル（obsidian-markdown, obsidian-bases, obsidian-cli, json-canvas）も変更しない。`Wiki/` フォルダ（メモから作った参照用のまとめ）は、毎週の定期タスク「学習メモから Wiki を更新」だけが更新する。
 
 `/reduce`、`/reflect`、`/reweave`、`/verify`、`/graph`、`/stats`、`/ralph`、`/pipeline` などの処理は、下の「対象範囲」だけを見ること。
 
 **対象範囲**：`00_受信箱/`、`メモ/`、`地図/`、`保管/`、`self/`、`templates/`、`ops/`、`manual/`
+
+Vault 直下のファイル（.md・.pdf・画像など）と `obsidian/` は、`.claude/settings.json` の `permissions.deny` で編集できないようにしてある（この CLAUDE.md も対象）。編集が必要なときは、ユーザーに deny を一時的に外してもらう。
 
 ## 2. セッションの進め方（orient → work → persist）
 
@@ -83,7 +88,7 @@ Vault 直下のファイルすべてと `obsidian/` フォルダ（日記 `2026-
 
 処理深度は **standard**。重要な資料は丁寧に（`deep`）、量が多いときは `quick` に、`ops/config.yaml` の `processing.depth` で切り替える。
 
-その他のコマンド：`/next`（次の一手）、`/stats`、`/graph`、`/tasks`、`/validate`、`/learn`、`/remember`、`/rethink`、`/refactor`。プラグインのコマンドは `/arscontexta:health`、`/arscontexta:help`、`/arscontexta:ask`、`/arscontexta:architect` など。
+その他のコマンド：`/next`（次の一手）、`/stats`、`/graph`、`/tasks`、`/validate`、`/learn`、`/remember`、`/rethink`、`/refactor`。プラグインのコマンドは `/arscontexta:health`、`/arscontexta:help`、`/arscontexta:ask`、`/arscontexta:architect` など。各コマンドの使い方は `manual/skills.md`、全体の説明は `manual/manual.md` を参照。
 
 ## 7. 発見しやすさ（discovery-first）
 
@@ -101,6 +106,7 @@ Vault 直下のファイルすべてと `obsidian/` フォルダ（日記 `2026-
   - `failed-trials.sh`：結果が「いかなかった」のメモ（失敗の振り返り用）
   - `untested-memos.sh`：結果が「未検証」のまま残っているメモ
   - `orphan-memos.sh`：どの地図にも載っていないメモ
+  - `yaml-risky.sh`：YAML が壊れやすい書き方（引用符なしの「: 」など）をしているファイル
 - 実行は `bash scripts/queries/<名前>.sh`。
 
 ## 9. 保守（条件ベース）
@@ -111,7 +117,7 @@ Vault 直下のファイルすべてと `obsidian/` フォルダ（日記 `2026-
 |------|------|
 | `00_受信箱/` に5件以上 | `/reduce` か `/pipeline` |
 | 地図に載っていないメモが3件以上 | `/reflect` |
-| 観察が10件以上、矛盾が5件以上 | `/rethink` |
+| status が pending の観察が10件以上、または status が open の矛盾が5件以上 | `/rethink` |
 | 30日以上更新がなくリンクが少ないメモ | `/reweave` |
 | 結果が「未検証」のまま古いメモ | 試して結果を書くよう提案 |
 
@@ -132,12 +138,4 @@ Vault 直下のファイルすべてと `obsidian/` フォルダ（日記 `2026-
 
 ## 12. 導出の根拠（要約）
 
-粒度 atomic、構成 flat、リンク explicit 中心、処理 standard、ナビゲーション 3階層、保守 condition-based、スキーマ moderate、自動化 full。Personal Assistant を土台に Research の要素を少し足した構成。詳細は `ops/derivation.md` と `ops/methodology/derivation-rationale.md`。
-
-## 13. 作成直後のスキル（有効化待ち）
-
-次のスキルは初期設定で作成されました。Claude Code（Claudian）を再起動すると使えるようになります。
-
-`/reduce` `/reflect` `/reweave` `/verify` `/validate` `/seed` `/ralph` `/pipeline` `/tasks` `/stats` `/graph` `/next` `/learn` `/remember` `/rethink` `/refactor`（作成日：2026-12-05）
-
-使い方の説明は `manual/manual.md` を参照。
+粒度 atomic、構成 flat、リンク explicit+implicit（意味検索が未導入のため explicit 中心）、処理 standard、ナビゲーション 3階層、保守 condition-based、スキーマ moderate、自動化 full。Personal Assistant を土台に Research の要素を少し足した構成。詳細は `ops/derivation.md` と `ops/methodology/derivation-rationale.md`。
