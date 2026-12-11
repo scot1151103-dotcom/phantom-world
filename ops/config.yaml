@@ -41,15 +41,12 @@ git:
   enabled: true
   auto_commit: true
 
-# 自動処理の対象外（既存ノート）。スキルはここに載ったものを読み書きしない。
+# 自動処理の対象外。スキルはここに載ったものを読み書きしない（2026-12-11 に CLAUDE.md 第1章と範囲を揃えた）。
+# "/*" は Vault 直下のファイルすべて（日記 2026-*.md、就職活動・履歴書・職務経歴書、既存のノート、PDF、画像など）。
+# 編集は .claude/settings.json の permissions.deny で技術的にも禁止している。
 protected_paths:
+  - "/*"
   - obsidian/
-  - "*.pdf"
-  - "*.webp"
-  - 2026-*.md
-  - 就職活動.md
-  - 履歴書.md
-  - 職務経歴書.md
 
 personality:
   enabled: false

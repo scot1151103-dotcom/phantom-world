@@ -13,12 +13,9 @@ AIで何ができるか・どう使うかを、調べたり試したりした内
 
 ## 1. 自動処理の対象外（重要）
 
-Vault 直下の次のものは、この知識ベースの一部ではありません。**読み取り・編集・移動・削除・取り込み・リンク付けを自動処理でしてはいけません**（ユーザーが明示的に頼んだときだけ触れる）。
+Vault 直下のファイルすべてと `obsidian/` フォルダ（日記 `2026-*.md`、就職活動・履歴書・職務経歴書、既存のノート、PDF、画像など）は、この知識ベースの一部ではありません。**読み取り・編集・移動・削除・取り込み・リンク付けを自動処理でしてはいけません**（ユーザーが明示的に頼んだときだけ触れる）。編集は `.claude/settings.json` の `permissions.deny` で技術的にも禁止しています。範囲の定義は `ops/derivation-manifest.md` の `protected_paths` と同じです。
 
-- 日記（`2026-*.md`）、就職活動・履歴書・職務経歴書（.md と PDF）
-- `obsidian/` フォルダ、画像（.webp など）、PDF
-- Vault 直下にある既存の .md すべて（`クロードが覚醒.md`、`クロードのスキル.md`、`Stream Deckのプラグインを作った.md`、`清掃.md`、`Obsidian 1週間マスター計画.md`、`Obsidian クイックスタート.md`、`リンクを作成.md` など）
-- `.claude/skills/` の既存スキル（obsidian-markdown, obsidian-bases, obsidian-cli, json-canvas）
+`.claude/skills/` の既存スキル（obsidian-markdown, obsidian-bases, obsidian-cli, json-canvas）も変更しない。
 
 `/reduce`、`/reflect`、`/reweave`、`/verify`、`/graph`、`/stats`、`/ralph`、`/pipeline` などの処理は、下の「対象範囲」だけを見ること。
 
@@ -55,19 +52,7 @@ Vault 直下の次のものは、この知識ベースの一部ではありま�
 - ファイル名に使えない文字（`\ / : * ? " < > |`）は避ける。
 
 ### 項目（YAML）
-`templates/メモ.md` が唯一の定義元です。
-
-```yaml
----
-description: "タイトルに無い情報を足す1文（200字以内）"
-topics: ["[[AI活用の試行]]"]
-試した日: 2026-12-05
-結果: うまくいった   # うまくいった / いかなかった / 一部うまくいった / 未検証
-関連メモ: ["[[別のメモ]]"]
-tags: [Claude, スキル]   # 既存 Vault と同じリスト形式の tags プロパティ
-出典: 
----
-```
+定義は `templates/メモ.md` の `_schema` だけ（必須・任意の項目、結果に書ける値、書き方の注意）。メモを作る前に必ず雛形を読む。
 
 - YAML のキー名（`description`、`topics` など）は変更しない。`topics` は日本語で「テーマ」と呼ぶ。
 - 本文末尾に「関連メモ」と「テーマ」のリンクも書く（人が読むため）。
@@ -112,7 +97,6 @@ tags: [Claude, スキル]   # 既存 Vault と同じリスト形式の tags プ�
 
 ## 8. スキーマと検索
 
-- 必須：`description`、`topics`、`試した日`、`結果`。任意：`関連メモ`、`tags`、`出典`。
 - よく使う検索（`scripts/queries/` にスクリプトあり）：
   - `failed-trials.sh`：結果が「いかなかった」のメモ（失敗の振り返り用）
   - `untested-memos.sh`：結果が「未検証」のまま残っているメモ

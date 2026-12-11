@@ -103,14 +103,10 @@ personality:
   formality: formal
   emotional_awareness: task-focused
 
+# "/*" は Vault 直下のファイルすべて（日記・就職関連・既存のノート・PDF・画像など）。CLAUDE.md 第1章と同じ範囲。
 protected_paths:
+  - "/*"
   - obsidian/
-  - "*.pdf"
-  - "*.webp"
-  - "2026-*.md"
-  - 就職活動.md
-  - 履歴書.md
-  - 職務経歴書.md
 ---
 
 # 導出マニフェスト

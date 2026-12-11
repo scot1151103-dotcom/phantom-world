@@ -34,3 +34,7 @@ observed: 2026-12-05
   - 「頼まれたときだけ触れる」は `permissions.ask` で実現する予定だったが、Claudian が自動で進めるモードでは確認が出なかったため、deny にした。触らせたいときはユーザーが deny を一時的に外す。
   - リストにない拡張子の新しいファイルは守られない。
 - **残った食い違い**：`ops/config.yaml` の `protected_paths` は日記・就職関連・PDF・画像・obsidian/ だけで、CLAUDE.md 第1章の「Vault 直下の既存 .md すべて」より狭い。技術的な保護は settings 側で範囲全体をカバーしたが、config.yaml はスキルの動作に影響するため変更していない。
+
+## 解消（2026-12-11）
+
+「残った食い違い」を解消した。CLAUDE.md 第1章、`ops/config.yaml` と `ops/derivation-manifest.md` の `protected_paths` を、どれも「Vault 直下のファイルすべて（`/*`）と `obsidian/`」に揃えた。protected_paths を機械的に読むスクリプトは無く、スキルは文として参照するだけなので、範囲を広げても動作は壊れない。settings.json の deny は拡張子の列挙のままで、`.svg` など列挙外の拡張子は技術的には守られていない。
