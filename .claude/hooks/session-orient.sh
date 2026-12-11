@@ -12,4 +12,14 @@ if [ -f ops/reminders.md ]; then
   DUE=$(grep -E '^- \[ \] [0-9]{4}-[0-9]{2}-[0-9]{2}' ops/reminders.md | head -5)
   [ -n "$DUE" ] && { echo "リマインダー:"; echo "$DUE"; }
 fi
+# GitHub とのずれを確認する（fetch で最新を見るだけ。取り込み・送信はしない）
+if git rev-parse --abbrev-ref '@{u}' >/dev/null 2>&1; then
+  if GIT_TERMINAL_PROMPT=0 timeout 6 git fetch -q 2>/dev/null; then
+    read -r AHEAD BEHIND <<< "$(git rev-list --left-right --count 'HEAD...@{u}' 2>/dev/null)"
+    [ "${BEHIND:-0}" -gt 0 ] && echo "注意: GitHub にだけある記録が ${BEHIND} 件あります。作業の前に git pull で取り込んでください。"
+    [ "${AHEAD:-0}" -gt 0 ] && echo "GitHub に送っていない記録が ${AHEAD} 件あります（push は依頼されたときだけ）。"
+  else
+    echo "GitHub とのずれを確認できませんでした（オフラインなど）。"
+  fi
+fi
 exit 0
