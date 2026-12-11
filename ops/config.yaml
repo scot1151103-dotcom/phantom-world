@@ -44,9 +44,11 @@ git:
 # 自動処理の対象外。スキルはここに載ったものを読み書きしない（2026-12-11 に CLAUDE.md 第1章と範囲を揃えた）。
 # "/*" は Vault 直下のファイルすべて（日記 2026-*.md、就職活動・履歴書・職務経歴書、既存のノート、PDF、画像など）。
 # 編集は .claude/settings.json の permissions.deny で技術的にも禁止している。
+# Wiki/ は毎週の定期タスク「学習メモから Wiki を更新」だけが更新する。
 protected_paths:
   - "/*"
   - obsidian/
+  - Wiki/
 
 personality:
   enabled: false

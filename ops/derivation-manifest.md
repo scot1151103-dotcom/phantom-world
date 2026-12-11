@@ -104,9 +104,11 @@ personality:
   emotional_awareness: task-focused
 
 # "/*" は Vault 直下のファイルすべて（日記・就職関連・既存のノート・PDF・画像など）。CLAUDE.md 第1章と同じ範囲。
+# Wiki/ は毎週の定期タスク「学習メモから Wiki を更新」だけが更新する。
 protected_paths:
   - "/*"
   - obsidian/
+  - Wiki/
 ---
 
 # 導出マニフェスト
