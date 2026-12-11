@@ -35,7 +35,8 @@ processing:
 
 provenance: minimal
 
-# git 自動保存はオン（書き込みのたびに自動でコミット。push はユーザーの依頼時のみ。2026-12-06 変更）
+# git 自動保存はオン（2026-12-06 変更）。プラグインの自動コミットは Write のときだけ動き、それまでの変更をまとめて記録する。
+# Edit や Bash だけで変えたときは作業の最後に手動でコミットする。push はユーザーの依頼時のみ。
 git:
   enabled: true
   auto_commit: true
