@@ -26,3 +26,7 @@ observed: 2026-12-06
 ## 対応（2026-12-09、/rethink 案G）
 
 16スキルの git の説明に「自動コミットは Write のときだけ動くので、Edit や Bash だけで変更したときは作業の最後に git add と git commit する」と書いた。プラグインの matcher 自体は変えていない。
+
+## 対応（2026-12-11）
+
+CLAUDE.md 第0章と ops/config.yaml のコメントの「書き込みのたびに自動で記録」を、実際の動き（Write のときだけ動く。Edit や Bash だけの変更は最後に手動でコミット）に合わせて書き直した。これで CLAUDE.md・config.yaml・スキルの説明が揃った。
