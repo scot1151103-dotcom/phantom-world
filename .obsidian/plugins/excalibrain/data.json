@@ -31,9 +31,9 @@
       "parent domain",
       "Parents",
       "source",
+      "topics",
       "u",
-      "up",
-      "topics"
+      "up"
     ],
     "children": [
       "Child",
@@ -188,7 +188,8 @@
   "navigationHistory": [
     "ロトの分析.md",
     "Obsidian 1週間マスター計画.md",
-    "Obsidian AI活用術.md"
+    "Obsidian AI活用術.md",
+    "CLAUDE.md"
   ],
   "allowOntologySuggester": true,
   "ontologySuggesterParentTrigger": "::p",

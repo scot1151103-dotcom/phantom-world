@@ -17,3 +17,14 @@
 # 最近開いたファイルの一覧（ファイル名に個人情報が入りうる）
 .obsidian/plugins/recent-files-obsidian/data.json
 .trash/
+
+# --- Vault 直下の新しいノート（知識ベースの対象外）は記録しない ---
+# すでに記録済みの直下のノートは対象外（記録が続く）。CLAUDE.md は記録する。
+/*.md
+!/CLAUDE.md
+
+# --- プラグインの本体（入れ直せば戻る。更新のたびに大きく変わる）は記録しない ---
+# 設定（data.json）は記録を続ける。
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/styles.css
